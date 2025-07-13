@@ -12,4 +12,5 @@ O projeto é um sistema feito para oferecer mais facilidade na hora de planejar 
 
 ## Diagrama de Classes:
 
-<img width="5000" height="5000" alt="Diagrama de Classes do planejador de rotas simples com base na distância " src="https://github.com/user-attachments/assets/c83bfcbf-e621-4a49-ab63-91b2529bf6cf" />
+<img width="3840" height="1102" alt="Diagrama de classes" src="https://github.com/user-attachments/assets/69439565-40cb-4f35-b82b-4cdf0360bb71" />
+
