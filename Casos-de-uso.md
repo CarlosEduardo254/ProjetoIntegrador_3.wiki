@@ -6,17 +6,18 @@
 * **Pré-condições:** O Estudante está na página principal da aplicação.
 * **Pós condições:** O Estudante visualizou com sucesso todas as etapas do algoritmo e o ciclo Hamiltoniano resultante com seu custo.
 * **Fluxo Principal (Cenário de Sucesso):**
-* *O sistema exibe uma interface para inserção de uma matriz de adjacência.
-* *O Estudante insere uma matriz de adjacência válida.
-* *O sistema valida a matriz e exibe a primeira etapa: a Árvore Geradora Mínima (AGM).
-* *O Estudante avança para a próxima etapa.
-* *O sistema exibe o emparelhamento perfeito de peso mínimo dos vértices de grau ímpar.
-* *O Estudante avança para a próxima etapa.
-*O *sistema exibe o ciclo Euleriano resultante.
-*O *Estudante avança para a etapa final.
-*O *sistema exibe o ciclo Hamiltoniano (rota final) e o custo total da rota.
+* * O sistema exibe uma interface para inserção de uma matriz de adjacência.
+* * O Estudante insere uma matriz de adjacência válida.
+* * O sistema valida a matriz e exibe a primeira etapa: a Árvore Geradora Mínima (AGM).
+* * O Estudante avança para a próxima etapa.
+* * O sistema exibe o emparelhamento perfeito de peso mínimo dos vértices de grau ímpar.
+* * O Estudante avança para a próxima etapa.
+*O * sistema exibe o ciclo Euleriano resultante.
+*O * Estudante avança para a etapa final.
+*O * sistema exibe o ciclo Hamiltoniano (rota final) e o custo total da rota.
 * **Fluxos alternativo:**
-* ** 1-Entrada Inválida:** Se o Estudante inserir uma matriz mal formatada (ex: não simétrica, caracteres inválidos), o sistema exibe uma mensagem de erro clara e não prossegue com o cálculo.
+* ** 1-Entrada Inválida:** 
+* * * Se o Estudante inserir uma matriz mal formatada (ex: não simétrica, caracteres inválidos), o sistema exibe uma mensagem de erro clara e não prossegue com o cálculo.
 
 
 ### Calcular Rota Otimizada com Endereços Reais - CDU-02
@@ -25,16 +26,18 @@
 * **Pré-condições:** O Planejador está na página principal da aplicação.
 * **Pós-condições:** A rota otimizada, com a sequência de paradas, o trajeto e a distância é exibida corretamente no mapa.
 * **Fluxo Principal (Cenário de Sucesso):**
-* *O sistema exibe uma interface para adicionar uma lista de endereços.
-* *O Planejador de Rota insere três ou mais endereços válidos e reconhecíveis.
-* *O Planejador de Rota aciona a função "Calcular Rota".
-* *O sistema utiliza APIs externas (Photon, OSRM) para obter as coordenadas e a matriz de distâncias entre os endereços.
-* *O sistema executa o algoritmo de Christofides para encontrar a ordem de visitação otimizada.
-* *O sistema exibe o trajeto otimizado e as paradas numeradas em um mapa interativo.
-* *O sistema exibe a distância total da rota.
+* * O sistema exibe uma interface para adicionar uma lista de endereços.
+* * O Planejador de Rota insere três ou mais endereços válidos e reconhecíveis.
+* * O Planejador de Rota aciona a função "Calcular Rota".
+* * O sistema utiliza APIs externas (Photon, OSRM) para obter as coordenadas e a matriz de distâncias entre os endereços.
+* * O sistema executa o algoritmo de Christofides para encontrar a ordem de visitação otimizada.
+* * O sistema exibe o trajeto otimizado e as paradas numeradas em um mapa interativo.
+* * O sistema exibe a distância total da rota.
 * **Fluxos Alternativos:**
-* **1-Endereço Não Reconhecido:** Se um endereço inserido não for encontrado pela API de geocodificação, o sistema notifica o Planejador, destacando o endereço problemático para correção.
-* **2-Falha na API Externa:** Se a comunicação com as APIs externas falhar, o sistema exibe uma mensagem de erro informando que o serviço está temporariamente indisponível.
+* **1-Endereço Não Reconhecido:** 
+* * *Se um endereço inserido não for encontrado pela API de geocodificação, o sistema notifica o Planejador, destacando o endereço problemático para correção.
+* **2-Falha na API Externa:** 
+* * *Se a comunicação com as APIs externas falhar, o sistema exibe uma mensagem de erro informando que o serviço está temporariamente indisponível.
 
 # Casos de uso informais
 * ### Visualizar Solução Teórica do PCV - CDU-03
