@@ -13,6 +13,8 @@ Responsabilidades:
 
 2. Back-end:
 
-Não aplicável (aplicação client-side).
+>*Não aplicável (aplicação client-side).
 
-3. Negócio: API Photon (Geocodificação e Sugestões de Endereços), API OSRM (Roteamento e Matriz de Distâncias)  
+3. Negócio: 
+>*API Photon (Geocodificação e Sugestões de Endereços) 
+>*API OSRM (Roteamento e Matriz de Distâncias)  
