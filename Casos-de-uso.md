@@ -16,7 +16,7 @@
 *O * Estudante avança para a etapa final.
 *O * sistema exibe o ciclo Hamiltoniano (rota final) e o custo total da rota.
 * **Fluxos alternativo:**
-* ** 1-Entrada Inválida:** 
+* **1-Entrada Inválida:** 
 * * * Se o Estudante inserir uma matriz mal formatada (ex: não simétrica, caracteres inválidos), o sistema exibe uma mensagem de erro clara e não prossegue com o cálculo.
 
 
