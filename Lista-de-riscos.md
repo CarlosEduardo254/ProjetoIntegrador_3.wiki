@@ -29,5 +29,5 @@
 
 # **Riscos de Usabilidade e Adoção**
 
-*Validação de Entradas do Usuário:
+**Validação de Entradas do Usuário:**
 >O projeto assume que os usuários fornecerão entradas válidas. Na prática, usuários cometerão erros (matrizes de adjacência mal formatadas, endereços ambíguos ou inexistentes). A falta de um tratamento de erro robusto e de feedback claro pode frustrar o usuário e tornar a ferramenta inutilizável.
