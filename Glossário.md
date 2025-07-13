@@ -1,3 +1,3 @@
 # Glossário do projeto
 
-<img width="461" height="672" alt="image" src="https://github.com/user-attachments/assets/8f64e0c0-c50c-4154-9f6e-ea9fb29490a5" />
+<img width="459" height="666" alt="image" src="https://github.com/user-attachments/assets/082fd513-b404-4966-a6ab-02067c3f7e2b" />
