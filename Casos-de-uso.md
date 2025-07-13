@@ -47,14 +47,14 @@ Um estudante de Ciência da Computação precisa entender como o algoritmo de Ch
 Um gerente de logística de uma pequena transportadora precisa definir a rota mais eficiente para um motorista que deve visitar 10 endereços diferentes em um dia. Ele acessa a ferramenta e insere todos os 10 endereços na lista. Ao clicar em "Calcular Rota", o sistema exibe em um mapa a sequência otimizada de paradas, o trajeto exato a ser percorrido e a distância total em quilômetros ajudando a empresa a economizar tempo.
 
 # Casos de uso resumidos
-* ###Visualizar Solução Teórica do PCV - CDU-05
+* ### Visualizar Solução Teórica do PCV - CDU-05
 1. Estudante entra na interface do sistema.
 1. Estudante insere uma matriz de adjacência representando o grafo.
 1. Estudante solicita a resolução do problema.
 1. Sistema exibe a visualização passo a passo do algoritmo de Christofides (AGM, emparelhamento, etc.).
 1. Sistema exibe o ciclo Hamiltoniano final e o custo total da rota.
 
-* ###Planejar Rota Prática - CDU06
+* ### Planejar Rota Prática - CDU06
 1. Planejador de Rota (transportadora/turista) entra na interface do sistema.
 1. Planejador insere uma lista de endereços a serem visitados.
 1. Planejador solicita o cálculo da rota.
