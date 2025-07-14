@@ -36,8 +36,6 @@
 * **Fluxos Alternativos:**
 * **1-Endereço Não Reconhecido:** 
 * * *Se um endereço inserido não for encontrado pela API de geocodificação, o sistema notifica o Planejador, destacando o endereço problemático para correção.
-* **2-Falha na API Externa:** 
-* * *Se a comunicação com as APIs externas falhar, o sistema exibe uma mensagem de erro informando que o serviço está temporariamente indisponível.
 
 # Casos de uso informais
 * ### Visualizar Solução Teórica do PCV - CDU-03
