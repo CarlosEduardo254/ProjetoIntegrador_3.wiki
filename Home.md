@@ -12,5 +12,8 @@ O projeto é um sistema feito para oferecer mais facilidade na hora de planejar 
 
 ## Diagrama de Classes:
 
-<img width="3840" height="1102" alt="Diagrama de classes" src="https://github.com/user-attachments/assets/69439565-40cb-4f35-b82b-4cdf0360bb71" />
+<img width="3840" height="2404" alt="Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-08-05-230755" src="https://github.com/user-attachments/assets/cd7848bc-c74c-45e8-b576-2077c5f0cdfe" />
 
+Para melhor visualização do Diagrama de Classes acesse:
+
+https://drive.google.com/drive/folders/126BNLUdK14uMm92Y88WO_SYpJLvnDX8V?usp=sharing
